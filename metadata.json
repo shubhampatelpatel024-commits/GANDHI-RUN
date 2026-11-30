@@ -1,0 +1,8 @@
+{
+  "name": "Tample Run",
+  "description": "A forest-themed endless runner browser game where you collect gold coins and outrun the forest monster.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
